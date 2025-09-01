@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "java",
+    "ORACLE_JDBC_URL": "jdbc:oracle:thin:@<SERVICE_NAME>?TNS_ADMIN=C:\\ruta\\a\\Wallet_XYZ",
+    "ORACLE_USER": "<USER>",
+    "ORACLE_PASSWORD": "<PASSWORD>",
+    "TNS_ADMIN": "<TNS-ruta>"
+  }
+}
